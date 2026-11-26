@@ -1,0 +1,6 @@
+{
+  "name": "The House of Nightmares",
+  "description": "A realistic 3D first-person survival horror game set inside an abandoned multi-storey Victorian house. Outsmart a terrifying stalker, solve puzzles, hide, and escape within five days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
